@@ -6,24 +6,25 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **8** | 0 | 8 | 0 | `2026-12-18` |
+| **9** | 0 | 9 | 0 | `2026-12-19` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (8)
+### DSA (9)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [7. Climbing stairs](./DSA/General/climbing-stairs) | [CPP](./DSA/General/climbing-stairs/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-17` |
-| 0002 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-14` |
-| 0003 | [5. Number of islands](./DSA/General/number-of-islands) | [CPP](./DSA/General/number-of-islands/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
-| 0004 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [CPP](./DSA/Linked-List/reverse-a-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-13` |
-| 0005 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-13` |
-| 0006 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-16` |
-| 0007 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [CPP](./DSA/General/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-18` |
-| 0008 | [1. Two Sum](./DSA/Arrays/two-sum) | [CPP](./DSA/Arrays/two-sum/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-13` |
+| 0002 | [9. K-th Largest element in an array](./DSA/Arrays/k-th-largest-element-in-an-array) | [CPP](./DSA/Arrays/k-th-largest-element-in-an-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-19` |
+| 0003 | [4. Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | ⚪ Unspecified | `Trees` | `2026-12-14` |
+| 0004 | [5. Number of islands](./DSA/General/number-of-islands) | [CPP](./DSA/General/number-of-islands/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-15` |
+| 0005 | [3. Reverse a LL](./DSA/Linked-List/reverse-a-ll) | [CPP](./DSA/Linked-List/reverse-a-ll/solution.cpp) | ⚪ Unspecified | `Linked-List` | `2026-12-13` |
+| 0006 | [2. Search X in sorted array](./DSA/Arrays/search-x-in-sorted-array) | [CPP](./DSA/Arrays/search-x-in-sorted-array/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-13` |
+| 0007 | [6. Subsets I](./DSA/Recursion/subsets-i) | [CPP](./DSA/Recursion/subsets-i/solution.cpp) | ⚪ Unspecified | `Recursion` | `2026-12-16` |
+| 0008 | [8. Trapping Rainwater](./DSA/General/trapping-rainwater) | [CPP](./DSA/General/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `General` | `2026-12-18` |
+| 0009 | [1. Two Sum](./DSA/Arrays/two-sum) | [CPP](./DSA/Arrays/two-sum/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-12-13` |
 
 ---
 
